@@ -1,0 +1,6 @@
+{
+  "name": "Nordic Rent",
+  "description": "Modern, sustainable furniture rental platform with flexible plans, curated categories, and seamless order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
